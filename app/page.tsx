@@ -16,7 +16,7 @@ export default function Home() {
       </p>
       
       <p>
-       I've worked some cool jobs in quant trading, product, hardware systems, and software development. I graduated from Duke as a triple major in ECE, Math, and CS with a minor in Chemistry. My undergrad research was funded by NASA. I also finished premed coursework to keep my parents happy.
+       I've worked some cool jobs in quant trading, product, hardware systems, and software development. I once founded an AI startup that raised $3.5m. I graduated from Duke as a triple major in ECE, Math, and CS with a minor in Chemistry. My undergrad research was funded by NASA. I also finished premed coursework to keep my parents happy.
       </p>
       
       <p>
