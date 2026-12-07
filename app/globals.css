@@ -193,6 +193,27 @@ th {
   line-height: 1.4;
   color: #555;
   font-style: normal;
+  font-weight: normal;
+  text-align: left;
+  text-decoration: none;
+  letter-spacing: normal;
+}
+
+.sidenote em,
+.sidenote strong,
+.sidenote b,
+.sidenote i,
+.sidenote em,
+.sidenote p,
+.sidenote div {
+  font-style: normal;
+  font-weight: normal;
+}
+
+.sidenote a,
+.marginnote a {
+  font-weight: normal;
+  font-style: normal;
 }
 
 /* Number shown inline in the sidenote */
@@ -233,9 +254,13 @@ th {
     margin-right: -220px;
     width: 180px;
     margin-top: 0.3rem;
-    margin-bottom: 1rem;
+    margin-bottom: 1.25rem;
     vertical-align: baseline;
     position: relative;
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
   }
 
   .sidenote-number-inline {

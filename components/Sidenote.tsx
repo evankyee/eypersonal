@@ -15,7 +15,7 @@ export function Sidenote({ id, children }: SidenoteProps) {
       <label
         htmlFor={`sidenote-${id}`}
         className="sidenote-number"
-        onClick={() => setIsOpen(!isOpen)}
+        aria-label={`Toggle sidenote ${id}`}
       >
         {id}
       </label>
